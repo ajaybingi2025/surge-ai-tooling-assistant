@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+groq
+python-multipart
+pymupdf
+python-docx
+pytesseract
+pillow

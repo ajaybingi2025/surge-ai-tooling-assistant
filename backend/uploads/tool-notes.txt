@@ -1,0 +1,3 @@
+For cast iron M12 x 1.75 threading, machine tapping is preferred for through holes.
+Thread milling is preferred for blind holes or expensive components where tap breakage risk must be reduced.
+For cast iron drilling around 10 mm, solid carbide drill with proper chip evacuation is preferred.
