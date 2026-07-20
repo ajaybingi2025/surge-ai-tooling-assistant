@@ -1,0 +1,19 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Uploaded/generated files
+backend/uploads/
+backend/ocr_uploads/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
